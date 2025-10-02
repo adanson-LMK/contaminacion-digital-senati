@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contaminación Digital - SENATI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0c4da1',
+                        secondary: '#1a73e8',
+                        accent: '#4285f4',
+                        dark: '#002d62',
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <header class="bg-gradient-to-r from-primary to-dark text-white py-12 md:py-16 relative overflow-hidden">
+        <div class="absolute bottom-0 left-0 right-0 h-2 bg-blue-400 opacity-80"></div>
+        <div class="container mx-auto px-4 text-center">
+            <img src="senati-1.jpg" alt="Logo SENATI" class="max-h-28 md:max-h-32 mx-auto mb-6 rounded-lg shadow-md transition-transform hover:scale-105">
+            <h1 class="text-3xl md:text-4xl font-bold mb-2 text-white">Contaminación Digital</h1>
+            <p class="text-lg md:text-xl mb-6">Un enfoque desde la formación técnica profesional</p>
+            <div class="bg-white bg-opacity-10 inline-block px-6 py-3 rounded-full backdrop-blur-sm">
+                <p class="text-sm md:text-base">Trabajo presentado por: [Tu Nombre]<br class="md:hidden">Curso: [Nombre del Curso]<br class="md:hidden">SENATI - [Sede]</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="bg-primary text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <ul class="flex flex-wrap justify-center md:justify-start">
+                <li><a href="#que-es" class="block py-3 px-4 md:px-6 hover:bg-white hover:bg-opacity-20 transition-colors">¿Qué es?</a></li>
+                <li><a href="#causas" class="block py-3 px-4 md:px-6 hover:bg-white hover:bg-opacity-20 transition-colors">Causas</a></li>
+                <li><a href="#soluciones" class="block py-3 px-4 md:px-6 hover:bg-white hover:bg-opacity-20 transition-colors">Soluciones</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-8 max-w-6xl">
+        <section id="que-es" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold mb-6 text-primary border-b-2 border-primary pb-2 inline-block">¿Qué es la Contaminación Digital?</h2>
+            <p class="text-gray-700 leading-relaxed mb-8">La contaminación digital se refiere al impacto ambiental generado por el uso de tecnologías digitales. En SENATI, como futuros profesionales técnicos, entendemos la importancia de desarrollar soluciones sostenibles en el ámbito tecnológico. Este impacto incluye la energía consumida por dispositivos, centros de datos y redes de transmisión de datos, aspectos que podemos optimizar a través de buenas prácticas técnicas.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-primary transition-all hover:shadow-lg hover:-translate-y-1">
+                    <span id="stat-energy" class="text-4xl font-bold text-primary block mb-2">0</span>
+                    <p class="text-gray-700">del consumo energético mundial proviene de las TIC</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-primary transition-all hover:shadow-lg hover:-translate-y-1">
+                    <span id="stat-co2" class="text-4xl font-bold text-primary block mb-2">0</span>
+                    <p class="text-gray-700">de las emisiones globales de CO₂ son generadas por la tecnología digital</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-primary transition-all hover:shadow-lg hover:-translate-y-1">
+                    <span id="stat-data" class="text-4xl font-bold text-primary block mb-2">0</span>
+                    <p class="text-gray-700">del tráfico global de datos es contenido duplicado o no utilizado</p>
+                </div>
+                    <span id="stat-waste" class="text-4xl font-bold text-primary block mb-2">0</span>
+                    <p class="text-gray-700">de residuos electrónicos se generaron en 2019 a nivel mundial</p>
+                </div>
+            </div>
+            
+            <div class="bg-blue-50 p-8 rounded-xl mb-12">
+                <h3 class="text-2xl font-bold text-primary mb-4">Casos de Éxito en SENATI</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h4 class="font-bold text-lg mb-2">Virtualización de Laboratorios</h4>
+                        <p class="text-gray-700">Implementación de laboratorios virtuales que han reducido el consumo energético en un 40%.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h4 class="font-bold text-lg mb-2">Programa de Reciclaje</h4>
+                        <p class="text-gray-700">Campaña de reciclaje de equipos electrónicos en todas las sedes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="causas" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold mb-6 text-primary border-b-2 border-primary pb-2 inline-block">Principales Causas</h2>
+            <p class="text-gray-700 mb-8">Como estudiantes de SENATI, es fundamental comprender cómo nuestras actividades en el ámbito de la tecnología impactan el medio ambiente:</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow border-l-4 border-blue-500">
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Infraestructura TI Ineficiente</h3>
+                    <p class="text-gray-700">Equipos obsoletos y sistemas mal configurados en laboratorios y empresas consumen más energía de la necesaria.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow border-l-4 border-blue-500">
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Almacenamiento en la Nube</h3>
+                    <p class="text-gray-700">El uso excesivo de servicios en la nube sin una gestión adecuada de datos puede generar un alto consumo energético en los centros de datos.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow border-l-4 border-blue-500">
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Desechos Electrónicos</h3>
+                    <p class="text-gray-700">La rápida obsolescencia de los equipos tecnológicos genera una gran cantidad de residuos difíciles de reciclar.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow border-l-4 border-blue-500">
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Uso Ineficiente de Recursos</h3>
+                    <p class="text-gray-700">Prácticas como dejar equipos encendidos innecesariamente o utilizar aplicaciones ineficientes contribuyen al problema.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="soluciones" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold mb-6 text-primary border-b-2 border-primary pb-2 inline-block">Acciones Prácticas</h2>
+            <p class="text-gray-700 mb-8">Como comunidad SENATI, podemos implementar las siguientes acciones para reducir nuestro impacto digital:</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6 mb-12">
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-transform hover:-translate-y-1 border-t-4 border-green-500">
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Uso Responsable</h3>
+                    <p class="text-gray-700">Apaga dispositivos cuando no los utilices y activa modos de ahorro de energía.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-transform hover:-translate-y-1 border-t-4 border-blue-500">
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Gestión de Datos</h3>
+                    <p class="text-gray-700">Elimina correos electrónicos innecesarios y archivos duplicados en la nube.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-transform hover:-translate-y-1 border-t-4 border-yellow-500">
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Reciclaje Electrónico</h3>
+                    <p class="text-gray-700">Participa en campañas de reciclaje de equipos electrónicos en tu sede SENATI.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-transform hover:-translate-y-1 border-t-4 border-red-500">
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Conciencia Digital</h3>
+                    <p class="text-gray-700">Comparte estas prácticas con tus compañeros y promueve una cultura de sostenibilidad digital.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="referencias" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold mb-6 text-primary border-b-2 border-primary pb-2 inline-block">Referencias y Fuentes</h2>
+            
+            <div class="bg-blue-50 p-8 rounded-xl mb-8">
+                <h3 class="text-2xl font-bold text-primary mb-4">Fuentes Consultadas</h3>
+                <ul class="space-y-3">
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">•</span>
+                        <span>Global e-Waste Monitor 2024 (United Nations University)</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">•</span>
+                        <span>ScienceDirect: "Digital Pollution: Environmental Impacts of Internet Use" (DOI: 10.1016/j.jclepro.2023.138761)</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-blue-600 mr-2">•</span>
+                        <span>Statista: Consumo energético global de centros de datos</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="bg-green-50 p-8 rounded-xl">
+                <h3 class="text-2xl font-bold text-green-800 mb-4">Perspectiva Internacional</h3>
+                <p class="text-gray-700 mb-4">Países como Alemania y Japón han implementado regulaciones estrictas para la gestión de residuos electrónicos y fomento de centros de datos verdes. La Unión Europea promueve el derecho a reparar dispositivos para extender su vida útil.</p>
+                
+                <div class="mt-6 p-4 bg-white rounded-lg border-l-4 border-green-500">
+                    <h4 class="font-bold text-green-700 mb-2">Iniciativas destacadas:</h4>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Directiva RAEE de la Unión Europea</li>
+                        <li>Ley de Economía Circular de Japón</li>
+                        <li>Plan de Acción de Economía Circular de Alemania</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg font-medium mb-2">© 2025 SENATI - Servicio Nacional de Adiestramiento en Trabajo Industrial</p>
+            <p class="text-gray-300 mb-3">Trabajo presentado como parte de la formación profesional</p>
+            <p class="text-sm text-gray-400">Tutor: [Nombre del Docente] | Carrera: [Nombre de la Carrera]</p>
+            
+            <div class="mt-6 pt-4 border-t border-gray-700">
+                <p class="text-sm text-gray-400">
+                    Este sitio web ha sido diseñado con un enfoque en la eficiencia energética y la sostenibilidad digital.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
